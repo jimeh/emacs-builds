@@ -77,7 +77,7 @@
     },
     "Emacs-30.1": {
       "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.arm64.dmg": 1185,
-      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.x86_64.dmg": 265
+      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.x86_64.dmg": 266
     },
     "Emacs-30.1-1": {
       "Emacs.2025-02-23.8ac894e.emacs-30-1-1.macOS-11.arm64.dmg": 335,
@@ -92,8 +92,8 @@
       "Emacs.2025-08-14.636f166.emacs-30-2.macOS-11.x86_64.dmg": 76
     },
     "Emacs-30.2-1": {
-      "Emacs.2025-08-14.636f166.emacs-30-2-1.macOS-11.arm64.dmg": 1599,
-      "Emacs.2025-08-14.636f166.emacs-30-2-1.macOS-11.x86_64.dmg": 237
+      "Emacs.2025-08-14.636f166.emacs-30-2-1.macOS-11.arm64.dmg": 1600,
+      "Emacs.2025-08-14.636f166.emacs-30-2-1.macOS-11.x86_64.dmg": 238
     },
     "Emacs-31.0.90-pretest": {
       "Emacs.2026-06-05.0ee48ac.emacs-31-0-90-pretest.macOS-11.arm64.dmg": 19,
@@ -104,7 +104,7 @@
       "Emacs.2026-07-23.57581b8.emacs-31-0-91-pretest.macOS-11.x86_64.dmg": 6
     },
     "Emacs-31.1": {
-      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg": 865,
+      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg": 869,
       "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.x86_64.dmg": 153
     },
     "Emacs.2021-05-08.bb8b8d7.master": {
@@ -3180,7 +3180,7 @@
       "Emacs.2023-07-13.ee4cc10.master.macOS-11.x86_64.dmg": 25
     },
     "Emacs.2023-07-14.d867558.master": {
-      "Emacs.2023-07-14.d867558.master.macOS-11.x86_64.dmg": 23
+      "Emacs.2023-07-14.d867558.master.macOS-11.x86_64.dmg": 24
     },
     "Emacs.2023-07-14.ea696ea.emacs-29": {
       "Emacs.2023-07-14.ea696ea.emacs-29.macOS-11.x86_64.dmg": 28
@@ -3237,10 +3237,10 @@
       "Emacs.2023-07-23.acebaa7.master.macOS-11.x86_64.dmg": 38
     },
     "Emacs.2023-07-24.8955853.master": {
-      "Emacs.2023-07-24.8955853.master.macOS-11.x86_64.dmg": 33
+      "Emacs.2023-07-24.8955853.master.macOS-11.x86_64.dmg": 34
     },
     "Emacs.2023-07-24.c2d95dd.emacs-29": {
-      "Emacs.2023-07-24.c2d95dd.emacs-29.macOS-11.x86_64.dmg": 42
+      "Emacs.2023-07-24.c2d95dd.emacs-29.macOS-11.x86_64.dmg": 43
     },
     "Emacs.2023-07-25.65834b8.master": {
       "Emacs.2023-07-25.65834b8.master.macOS-11.x86_64.dmg": 36
