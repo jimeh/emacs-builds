@@ -104,7 +104,7 @@
       "Emacs.2026-07-23.57581b8.emacs-31-0-91-pretest.macOS-11.x86_64.dmg": 7
     },
     "Emacs-31.1": {
-      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg": 951,
+      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg": 970,
       "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.x86_64.dmg": 165
     },
     "Emacs.2021-05-08.bb8b8d7.master": {
@@ -3186,7 +3186,7 @@
       "Emacs.2023-07-14.ea696ea.emacs-29.macOS-11.x86_64.dmg": 30
     },
     "Emacs.2023-07-15.17073af.emacs-29": {
-      "Emacs.2023-07-15.17073af.emacs-29.macOS-11.x86_64.dmg": 27
+      "Emacs.2023-07-15.17073af.emacs-29.macOS-11.x86_64.dmg": 28
     },
     "Emacs.2023-07-15.c5fa58c.master": {
       "Emacs.2023-07-15.c5fa58c.master.macOS-11.x86_64.dmg": 25
@@ -6716,7 +6716,7 @@
       "Emacs.2026-11-21.aaa70b9.master.macOS-11.x86_64.dmg": 2
     },
     "Emacs.2026-11-22.6522098.master": {
-      "Emacs.2026-11-22.6522098.master.macOS-11.arm64.dmg": 52,
+      "Emacs.2026-11-22.6522098.master.macOS-11.arm64.dmg": 61,
       "Emacs.2026-11-22.6522098.master.macOS-11.x86_64.dmg": 2
     },
     "Emacs.2026-11-23.5c48bd7.master": {
@@ -6804,7 +6804,7 @@
       "Emacs.2026-12-22.1c7cf25.master.macOS-11.x86_64.dmg": 1
     },
     "Emacs.2026-12-23.b33b9ff.master": {
-      "Emacs.2026-12-23.b33b9ff.master.macOS-11.arm64.dmg": 4,
+      "Emacs.2026-12-23.b33b9ff.master.macOS-11.arm64.dmg": 6,
       "Emacs.2026-12-23.b33b9ff.master.macOS-11.x86_64.dmg": 3
     },
     "Test Builds (30-2-deps-upgrade)": {
