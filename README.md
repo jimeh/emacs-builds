@@ -50,7 +50,9 @@
 
 ## System Requirements
 
-- Builds produced after 2024-11-30:
+- Builds produced from 2026-12-31 onwards:
+  - macOS 12 Monterey or later, for both Apple Silicon and Intel builds.
+- Builds produced between 2024-11-30 and 2026-12-31:
   - macOS 11 or later.
 - Builds produced before 2024-11-30:
   - macOS 13 Ventura or later for Apple Silicon builds.
@@ -188,6 +190,23 @@ Please see [Issues][] for details of things to come, or to report issues.
 [issues]: https://github.com/jimeh/emacs-builds/issues
 
 ## News / Recent Changes
+
+### 2026-12-31 — Native compilation on macOS 27, drop macOS 11 support
+
+Native compilation works again on macOS 27. Older builds fail there with
+`invalid version number in '-mmacosx-version-min=18.0'`, as reported in
+[#71][71].
+
+The libgccjit library and the libraries it needs (zlib, GMP, MPFR, and MPC) now
+come from [jimeh/emacs-build-deps][] instead of Nix. All other libraries still
+come from Nix. Xcode Command Line Tools are still needed for native compilation.
+
+Additionally, macOS 12 Monterey is now the minimum required version for both
+Intel and Apple Silicon builds, as the packages from emacs-build-deps are built
+for macOS 12.
+
+[71]: https://github.com/jimeh/emacs-builds/issues/71
+[jimeh/emacs-build-deps]: https://github.com/jimeh/emacs-build-deps
 
 ### 2024-12-01 — Apple Silicon builds all the time, more stability via Nix
 
