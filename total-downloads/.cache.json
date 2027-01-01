@@ -76,8 +76,8 @@
       "Emacs.2024-12-19.68bcabf.emacs-30-0-93-pretest.macOS-11.x86_64.dmg": 64
     },
     "Emacs-30.1": {
-      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.arm64.dmg": 1195,
-      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.x86_64.dmg": 276
+      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.arm64.dmg": 1196,
+      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.x86_64.dmg": 277
     },
     "Emacs-30.1-1": {
       "Emacs.2025-02-23.8ac894e.emacs-30-1-1.macOS-11.arm64.dmg": 336,
@@ -104,7 +104,7 @@
       "Emacs.2026-07-23.57581b8.emacs-31-0-91-pretest.macOS-11.x86_64.dmg": 7
     },
     "Emacs-31.1": {
-      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg": 1049,
+      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.arm64.dmg": 1061,
       "Emacs.2026-08-24.a360712.emacs-31-1.macOS-11.x86_64.dmg": 168
     },
     "Emacs.2021-05-08.bb8b8d7.master": {
@@ -2925,7 +2925,7 @@
       "Emacs.2023-05-23.212884f.emacs-29.macOS-11.x86_64.dmg": 33
     },
     "Emacs.2023-05-24.af4791b.master": {
-      "Emacs.2023-05-24.af4791b.master.macOS-11.x86_64.dmg": 30
+      "Emacs.2023-05-24.af4791b.master.macOS-11.x86_64.dmg": 31
     },
     "Emacs.2023-05-25.4b3de74.master": {
       "Emacs.2023-05-25.4b3de74.master.macOS-11.x86_64.dmg": 32
@@ -3042,7 +3042,7 @@
       "Emacs.2023-06-14.c835758.emacs-29.macOS-11.x86_64.dmg": 31
     },
     "Emacs.2023-06-15.0a1459f.emacs-29": {
-      "Emacs.2023-06-15.0a1459f.emacs-29.macOS-11.x86_64.dmg": 25
+      "Emacs.2023-06-15.0a1459f.emacs-29.macOS-11.x86_64.dmg": 26
     },
     "Emacs.2023-06-15.f2aae8b.master": {
       "Emacs.2023-06-15.f2aae8b.master.macOS-11.x86_64.dmg": 26
@@ -5165,11 +5165,11 @@
     },
     "Emacs.2025-05-27.b6d5f50.master": {
       "Emacs.2025-05-27.b6d5f50.master.macOS-11.arm64.dmg": 50,
-      "Emacs.2025-05-27.b6d5f50.master.macOS-11.x86_64.dmg": 52
+      "Emacs.2025-05-27.b6d5f50.master.macOS-11.x86_64.dmg": 53
     },
     "Emacs.2025-05-29.f0bec20.master": {
-      "Emacs.2025-05-29.f0bec20.master.macOS-11.arm64.dmg": 51,
-      "Emacs.2025-05-29.f0bec20.master.macOS-11.x86_64.dmg": 50
+      "Emacs.2025-05-29.f0bec20.master.macOS-11.arm64.dmg": 52,
+      "Emacs.2025-05-29.f0bec20.master.macOS-11.x86_64.dmg": 51
     },
     "Emacs.2025-06-01.c3f4e6c.master": {
       "Emacs.2025-06-01.c3f4e6c.master.macOS-11.arm64.dmg": 31,
@@ -6656,7 +6656,7 @@
       "Emacs.2026-10-30.f982de0.master.macOS-11.x86_64.dmg": 4
     },
     "Emacs.2026-10-31.79c4a9b.master": {
-      "Emacs.2026-10-31.79c4a9b.master.macOS-11.arm64.dmg": 52,
+      "Emacs.2026-10-31.79c4a9b.master.macOS-11.arm64.dmg": 61,
       "Emacs.2026-10-31.79c4a9b.master.macOS-11.x86_64.dmg": 3
     },
     "Emacs.2026-11-01.72d7ef1.master": {
@@ -6823,9 +6823,17 @@
       "Emacs.2026-12-29.c708451.master.macOS-11.arm64.dmg": 6,
       "Emacs.2026-12-29.c708451.master.macOS-11.x86_64.dmg": 2
     },
+    "Emacs.2026-12-31.1bf7f71.master": {
+      "Emacs.2026-12-31.1bf7f71.master.macOS-12.arm64.dmg": 2,
+      "Emacs.2026-12-31.1bf7f71.master.macOS-12.x86_64.dmg": 2
+    },
     "Test Builds (30-2-deps-upgrade)": {
       "Emacs.2025-08-14.636f166.emacs-30-2.macOS-11.arm64.test.30-2-deps-upgrade.dmg": 22,
       "Emacs.2025-08-14.636f166.emacs-30-2.macOS-11.x86_64.test.30-2-deps-upgrade.dmg": 9
+    },
+    "Test Builds (31-1-own-libgccjit)": {
+      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-12.arm64.test.31-1-own-libgccjit.dmg": 1,
+      "Emacs.2026-08-24.a360712.emacs-31-1.macOS-12.x86_64.test.31-1-own-libgccjit.dmg": 1
     },
     "Test Builds (emacs-32-patch-date-gating-20261017)": {
       "Emacs.2026-10-17.b709d46.master.macOS-11.arm64.test.emacs-32-patch-date-gating-20261017.dmg": 1
@@ -6833,6 +6841,10 @@
     "Test Builds (fix-dupe-rpaths)": {
       "Emacs.2025-06-26.a002ca7.master.macOS-11.arm64.test.fix-dupe-rpaths.dmg": 4,
       "Emacs.2025-06-26.a002ca7.master.macOS-11.x86_64.test.fix-dupe-rpaths.dmg": 1
+    },
+    "Test Builds (master-own-image-data)": {
+      "Emacs.2026-12-31.1bf7f71.master.macOS-12.arm64.test.master-own-image-data.dmg": 1,
+      "Emacs.2026-12-31.1bf7f71.master.macOS-12.x86_64.test.master-own-image-data.dmg": 1
     },
     "Test Builds (privacy-usage-descriptions-entitlements-20260805)": {
       "Emacs.2026-08-05.69b9bfe.master.macOS-11.arm64.test.privacy-usage-descriptions-entitlements-20260805.dmg": 1
@@ -6880,8 +6892,8 @@
       "Emacs.2024-10-26.ed1d691.emacs-30-0-92-pretest.macOS-11.arm64.test.use-nix-34.dmg": 1
     },
     "Test builds for macOS 15.4 (Issue #52)": {
-      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.arm64.dmg": 323,
-      "Emacs.2025-03-06.fb33e3b.master.macOS-11.arm64.dmg": 100
+      "Emacs.2025-02-23.8ac894e.emacs-30-1.macOS-11.arm64.dmg": 324,
+      "Emacs.2025-03-06.fb33e3b.master.macOS-11.arm64.dmg": 101
     }
   }
 }
