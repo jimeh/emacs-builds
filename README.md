@@ -8,7 +8,6 @@
 [![GitHub release (pretest)](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimeh%2Fhomebrew-emacs-builds%2Fmeta%2FCasks%2Femacs-app-pretest%2Fshield.json)](https://github.com/jimeh/emacs-builds/releases?q=pretest&expanded=true)
 [![GitHub release (nightly)](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimeh%2Fhomebrew-emacs-builds%2Fmeta%2FCasks%2Femacs-app-nightly%2Fshield.json)](https://github.com/jimeh/emacs-builds/releases?q=master&expanded=true)
 [![GitHub release (monthly)](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimeh%2Fhomebrew-emacs-builds%2Fmeta%2FCasks%2Femacs-app-monthly%2Fshield.json)](https://github.com/jimeh/emacs-builds/releases?q=master&expanded=true)
-[![GitHub release (known good nightly)](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimeh%2Fhomebrew-emacs-builds%2Fmeta%2FCasks%2Femacs-app-good%2Fshield.json)](https://github.com/jimeh/emacs-builds/issues/7)
 [![GitHub issues](https://img.shields.io/github/issues-raw/jimeh/emacs-builds?style=flat&logo=github&logoColor=white)](https://github.com/jimeh/emacs-builds/issues)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr-raw/jimeh/emacs-builds?style=flat&logo=github&logoColor=white)](https://github.com/jimeh/emacs-builds/pulls)
 [![Total downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimeh%2Femacs-builds%2Fmeta%2Ftotal-downloads%2Fshield.json)](https://github.com/jimeh/emacs-builds/releases)
@@ -68,13 +67,10 @@ See the [Releases][] page to download latest builds, or [here][latest] for the
 latest stable release.
 
 Nightly builds of Emacs are for the most part just fine, but if you don't like
-living too close to the edge, see issue [#7 Known Good Nightly Builds][7] for a
-list of recent nightly builds which have been actively used by a living being
-for at least a day or two without any obvious issues.
+living too close to the edge, use the latest stable release instead.
 
 [releases]: https://github.com/jimeh/emacs-builds/releases
 [latest]: https://github.com/jimeh/emacs-builds/releases/latest
-[7]: https://github.com/jimeh/emacs-builds/issues/7
 
 ### Homebrew Cask
 
@@ -98,11 +94,6 @@ Homebrew Tap provides the following casks:
   branch, updated on the 1st of each month.
   ```bash
   brew install --cask jimeh/emacs-builds/emacs-app-monthly
-  ```
-- `jimeh/emacs-builds/emacs-app-good` for the latest known good nightly build
-  listed on [#7][7]:
-  ```bash
-  brew install --cask jimeh/emacs-builds/emacs-app-good
   ```
 
 ## Apple Silicon
