@@ -13,6 +13,8 @@ content.
 - Run `mise run pin:actions:audit` with `GITHUB_TOKEN` set to verify the
   configured minimum action release age.
 - Run `mise lock` after changing mise tool constraints.
+- Update the `dmgbuild` pins with the command in the comment above the `Install
+  dmgbuild` step in `.github/workflows/_build_emacs.yml`.
 - `pinact` is configured with a 3-day minimum release age in `.pinact.yaml`.
 
 ## Workflow Constraints
